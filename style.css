@@ -1,0 +1,19 @@
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: grey;
+  padding: 30px;
+}
+.container > div {
+  background-color:burlywood;
+  border: 3px solid black;
+  padding: 30px;
+  font-size: 20px;
+  text-align: center;
+  border: 6px solid;
+ 
+}
+.items{
+  border-radius: 20px;
+  margin: 20px;
+}
